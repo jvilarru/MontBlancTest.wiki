@@ -1,0 +1,4 @@
+
+Puppet is a configuration management solution that allows you to define the state of your IT infrastructure, and then automatically enforces this desired state.
+In the Mont-Blanc project we are using it to deploy the project's software stack across all the different plattforms available to the project.
+Puppet uses a set of configuration files called modules and manifests, in these files it is specified the desired state of the IT infrastructure one wants to manage, in this repository one can find the modules and manifests used in the Mont-Blanc project to manage all the different ARM mini-clusters and also the Mont-Blanc prototype, with this files puppet installs and manages all the required software so that each machine where it is used becomes a fully functional HPC node.
