@@ -1,5 +1,5 @@
 
-Puppet is a configuration management solution that allows one to define the state of a IT infrastructure, and then automatically enforces this desired state,it uses a set of configuration files called modules and manifests, in these files it is specified the desired state of the IT infrastructure one wants to manage, in this repository one can find the modules and manifests used in the Mont-Blanc project to manage all the different ARM mini-clusters and also the Mont-Blanc prototype, with this files puppet installs and manages the project's software stack so that each machine where it is used becomes a fully functional HPC node.
+Puppet is a configuration management solution that allows one to define the state of any IT infrastructure, and then automatically enforces this desired state,it uses a set of configuration files called modules and manifests, in these files it is specified the desired state of the IT infrastructure one wants to manage, in this repository one can find the modules and manifests used in the Mont-Blanc project to manage all the different ARM mini-clusters and also the Mont-Blanc prototype, with this files puppet installs and manages the project's software stack so that each machine where it is used becomes a fully functional HPC node.
 
 It is very important to take into account that puppet is a declarative language, so we need to bare in mind that we are specifying a final state in the machine not the way to reach that final state, we just need to explain to puppet how we want the machine to be and it takes care to make it happen. It is nearly the opposite of a procedural language as it is bash script or C.
 
@@ -20,23 +20,20 @@ Modules
 * **extrae**: Used to install extrae tool
 * **fftw**: It install fftw single and double precision libraries
 * **gnu_compiler**: It compiles the compiler, isn't it awesome?
-* **hadoop**
 * **hdf5**: Used to install hdf5 library
 * **lapack**: Used to install the lapack library
 * **lustre**: used to define any lustre mount points needed
 * **mali**: Used to get the mali to work
 * **mpich**: Used to install the mpich library
-* **nfs**
-* **ntp**
-* **ompss**
-* **opengl**
-* **openmpi**
-* **openstack**
-* **papi**
-* **puppet**
-* **slurm_client**
-* **stdlib**
-* **sudo**
+* **nfs**: Used to define the nfs mount points as well as installing the needed packages to do so
+* **ntp**: This module is used to have a ntp daemon in order to have the correct time in the nodes
+* **ompss**: This module is used to install ompss 
+* **opengl**: This module install opengl libraries and headers
+* **openmpi**: This module install openmpi libraries and runtime
+* **papi**: Installs papi software
+* **puppet**: Ensures that puppet stays correctly install and upgraded as well as defining it to run regularly
+* **slurm_client**: It installs the slurm client
+* **stdlib**: standard library of puppet
 
 
 
