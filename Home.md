@@ -13,15 +13,15 @@ Modules
 * **admin_tools**: This module is used to have all the tools needed by the administrators of the machine, it has a defined sub-module that is used to grant administrative power to a user
 * **applications**: This module adds all the applications at once with the default configuration
 * **apt**: This modules ensures that apt-get update is executed when needed
-* **atlas**
-* **boost**
-* **build_source**
-* **environment_modules**
-* **extrae**
-* **fftw**
-* **gnu_compiler**
+* **atlas**: Used to install ATLAS library
+* **boost**: Install boost library
+* **build_source**: MMMmmmmmm very long, maybe later, or maybe it will have its own section
+* **environment_modules**: MMMMM maybe its own setion too
+* **extrae**: Used to install extrae tool
+* **fftw**: It install fftw single and double precision libraries
+* **gnu_compiler**: It compiles the compiler, isn't it awesome?
 * **hadoop**
-* **hdf5**
+* **hdf5**: Used to install hdf5 library
 * **lapack**
 * **lustre**
 * **mali**
