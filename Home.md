@@ -37,7 +37,6 @@ Modules
 * **slurm_client**
 * **stdlib**
 * **sudo**
-* **test**
 
 
 
