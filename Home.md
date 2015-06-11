@@ -15,6 +15,7 @@ Modules
 * applications
 ···This module adds all the applications at once with the default configuration
 * apt
+···This modules ensures that apt-get update is executed when needed
 * atlas
 * boost
 * build_source
