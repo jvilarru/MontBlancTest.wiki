@@ -10,36 +10,34 @@ Modules are self-contained bundles of puppet code and data, one can use pre-buil
 Modules
 =======
 
-* admin_tools
-⋅⋅⋅This module is used to have all the tools needed by the administrators of the machine, it has a defined sub-module that is used to grant administrative power to a user
-* applications
-···This module adds all the applications at once with the default configuration
-* apt
-···This modules ensures that apt-get update is executed when needed
-* atlas
-* boost
-* build_source
-* environment_modules
-* extrae
-* fftw
-* gnu_compiler
-* hadoop
-* hdf5
-* lapack
-* lustre
-* mali
-* mpich
-* nfs
-* ntp
-* ompss
-* opengl
-* openmpi
-* openstack
-* papi
-* puppet
-* slurm_client
-* stdlib
-* sudo
+* *admin_tools*: This module is used to have all the tools needed by the administrators of the machine, it has a defined sub-module that is used to grant administrative power to a user
+* *applications*: This module adds all the applications at once with the default configuration
+* *apt*: This modules ensures that apt-get update is executed when needed
+* *atlas*
+* *boost*
+* *build_source*
+* *environment_modules*
+* *extrae*
+* *fftw*
+* *gnu_compiler*
+* *hadoop*
+* *hdf5*
+* *lapack*
+* *lustre*
+* *mali*
+* *mpich*
+* *nfs*
+* *ntp*
+* *ompss*
+* *opengl*
+* *openmpi*
+* *openstack*
+* *papi*
+* *puppet*
+* *slurm_client*
+* *stdlib*
+* *sudo*
+* *test*
 
 
 
