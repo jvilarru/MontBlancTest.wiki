@@ -22,10 +22,10 @@ Modules
 * **gnu_compiler**: It compiles the compiler, isn't it awesome?
 * **hadoop**
 * **hdf5**: Used to install hdf5 library
-* **lapack**
-* **lustre**
-* **mali**
-* **mpich**
+* **lapack**: Used to install the lapack library
+* **lustre**: used to define any lustre mount points needed
+* **mali**: Used to get the mali to work
+* **mpich**: Used to install the mpich library
 * **nfs**
 * **ntp**
 * **ompss**
